@@ -4,7 +4,7 @@
      SPDX-FileCopyrightText: crDroid Android Project
      SPDX-License-Identifier: Apache-2.0
 -->
-<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+<resources>
 
     <!-- Common -->
     <string name="themestore_download_only">Download, install later</string>
@@ -150,22 +150,18 @@
 
     <!-- Clock style -->
     <string name="themestore_clock_title">Custom clock style</string>
-    <string name="themestore_clock_swipe_hint">Swipe left or right to preview clock styles</string>
-    <string name="themestore_clock_browse_all">Browse All Clocks</string>
-    <string name="themestore_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> applied</string>
-    <string name="themestore_clock_font_title">Clock font style</string>
-    <string name="themestore_clock_color_mode_title">Custom clock color mode</string>
-    <string name="themestore_clock_opacity_title">Custom clock opacity</string>
-    <string name="themestore_clock_opacity_summary">Adjust the transparency of custom clock style</string>
+    <string name="themestore_clock_other">Chosen in Wallpaper &amp; style</string>
+    <string name="themestore_clock_preview_large">Large</string>
+    <string name="themestore_clock_preview_small">Small</string>
+    <string name="themestore_clock_customize_section">Customize</string>
     <string name="themestore_clock_size_title">Clock size</string>
-    <string name="themestore_clock_size_summary">Scale the lock screen clock</string>
+    <string name="themestore_clock_weight_title">Weight</string>
+    <string name="themestore_clock_width_title">Width</string>
+    <string name="themestore_clock_color_title">Clock color</string>
+    <string name="themestore_clock_color_wallpaper">Matches your wallpaper</string>
     <string name="themestore_clock_dynamic_size_title">Dynamic clock size</string>
-    <string name="themestore_clock_dynamic_size_summary">Enlarge the clock when there are no notifications or media on the lock screen. Very large clock styles keep their size</string>
-    <string name="themestore_clock_margin_top_title">Custom clock height</string>
-    <string name="themestore_clock_margin_top_summary">Adjust the height of custom clock style</string>
-    <string name="themestore_clock_aod_anim_title">Custom clock AOD animation</string>
-    <string name="themestore_clock_aod_anim_summary">Set AOD animation for custom clock style</string>
-    <string name="themestore_clock_footer">Custom clock style replaces AOSP clock styles with custom clocks. Smartspace will be disabled. You can enable and use custom weather instead.</string>
+    <string name="themestore_clock_large_summary">Enlarge the clock when there are no notifications or media on the lock screen</string>
+    <string name="themestore_clock_packs_footer">Clock styles change the lock screen clock. Size and font options depend on the style, and each style remembers its own. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it. Other clocks can be chosen in Wallpaper &amp; style.</string>
 
     <!-- Color picker -->
     <string name="themestore_color_picker_title">Select color</string>
